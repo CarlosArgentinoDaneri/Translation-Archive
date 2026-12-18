@@ -1,2 +1,3 @@
-# Translation-Archive
-A personal archive of translations, drafts, revisions, and works in progress.
+# Translation Archive
+
+*A rather modest archive, still under construction.*
